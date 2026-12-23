@@ -1,5 +1,7 @@
 services:
   invoices:
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
     build: .
     container_name: 2510-invoices
     restart: unless-stopped
